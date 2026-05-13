@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timesheet Control</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">TC</span>
+          <div>
+            <p>Timesheet Control</p>
+            <strong>Workforce hours</strong>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Primary navigation">
+          <button class="nav-item active" data-view="dashboard">Dashboard</button>
+          <button class="nav-item" data-view="rota">ROTA</button>
+          <button class="nav-item" data-view="timesheet">My Timesheet</button>
+          <button class="nav-item" data-view="approvals">Approvals</button>
+          <button class="nav-item" data-view="payroll">Payroll</button>
+          <button class="nav-item" data-view="admin">Admin Portal</button>
+        </nav>
+
+        <section class="profile-card">
+          <span class="status-dot"></span>
+          <div>
+            <p>Signed in as</p>
+            <strong>Priya Shah, Admin</strong>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Timesheet MVP</p>
+            <h1 id="viewTitle">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-button" id="resetDemo">Reset demo</button>
+            <button class="primary-button" id="quickAdd">Add time</button>
+          </div>
+        </header>
+
+        <section class="notice" role="status">
+          Role-based prototype with ROTA scheduling, employee submission, manager approvals, admin CRUD, audit history, and payroll CSV export.
+        </section>
+
+        <section id="view-dashboard" class="view active"></section>
+        <section id="view-rota" class="view"></section>
+        <section id="view-timesheet" class="view"></section>
+        <section id="view-approvals" class="view"></section>
+        <section id="view-payroll" class="view"></section>
+        <section id="view-admin" class="view"></section>
+      </main>
+    </div>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden>
+      <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+        <header class="drawer-header">
+          <div>
+            <p class="eyebrow" id="drawerKicker">Edit</p>
+            <h2 id="drawerTitle">Record</h2>
+          </div>
+          <button class="icon-button" id="closeDrawer" aria-label="Close">x</button>
+        </header>
+        <form id="drawerForm" class="drawer-form"></form>
+      </aside>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
